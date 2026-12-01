@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.7...v1.1.8) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** add glob@13 override and raise engine.io floor for open alerts ([#125](https://github.com/forbiddenlink/spiralsounds/issues/125)) ([5665b70](https://github.com/forbiddenlink/spiralsounds/commit/5665b70940e344da776c77da0e418adfc2ab9613))
+
 ## [1.1.7](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.6...v1.1.7) (2026-11-20)
 
 
