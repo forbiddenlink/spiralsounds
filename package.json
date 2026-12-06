@@ -60,7 +60,7 @@
     "overrides": {
       "@tootallnate/once": ">=3.0.1 <4",
       "body-parser": ">=2.3.0 <3",
-      "cross-spawn": ">=7.1.0 <8.0.0",
+      "cross-spawn": ">=7.1.1 <8.0.0",
       "brace-expansion@1": ">=1.1.21 <2.0.0",
       "brace-expansion@2": ">=2.1.7 <3.0.0",
       "browserslist": ">=4.28.7 <5",
