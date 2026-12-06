@@ -60,6 +60,7 @@
     "overrides": {
       "@tootallnate/once": ">=3.0.1 <4",
       "body-parser": ">=2.3.0 <3",
+      "cross-spawn": ">=7.1.0 <8.0.0",
       "brace-expansion@1": ">=1.1.21 <2.0.0",
       "brace-expansion@2": ">=2.1.7 <3.0.0",
       "browserslist": ">=4.28.7 <5",
@@ -76,7 +77,7 @@
       "picomatch": ">=2.3.2 <5",
       "qs": ">=6.16.1 <7",
       "socket.io-parser": ">=4.2.7 <5",
-      "tar": ">=7.5.19 <8",
+      "tar": ">=8.0.2 <9",
       "undici": ">=8.12.2 <9",
       "validator": ">=13.15.22 <14",
       "ws": ">=8.21.0 <9",
