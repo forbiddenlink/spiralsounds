@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.10](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.9...v1.1.10) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn floor to 7.1.1 for GHSA-w3gc-668g-rf8f ([#132](https://github.com/forbiddenlink/spiralsounds/issues/132)) ([8b640f9](https://github.com/forbiddenlink/spiralsounds/commit/8b640f941cf6a863499797a527034d43129c11f4))
+
 ## [1.1.9](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.8...v1.1.9) (2026-12-06)
 
 
