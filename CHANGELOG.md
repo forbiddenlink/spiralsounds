@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.9](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.8...v1.1.9) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** raise cross-spawn and tar floors for GHSA-ghv9-86vm-4v8m and tar 8 advisories ([#130](https://github.com/forbiddenlink/spiralsounds/issues/130)) ([7bab703](https://github.com/forbiddenlink/spiralsounds/commit/7bab7033bd01f39a849491ef021224d7573f7015))
+
 ## [1.1.8](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.7...v1.1.8) (2026-12-01)
 
 
