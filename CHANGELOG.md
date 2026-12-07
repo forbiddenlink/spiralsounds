@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.11](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.10...v1.1.11) (2026-12-07)
+
+
+### Bug Fixes
+
+* **release:** request workflows permission on the release app token ([#134](https://github.com/forbiddenlink/spiralsounds/issues/134)) ([201c766](https://github.com/forbiddenlink/spiralsounds/commit/201c76627b6b4384e99060573f6b271ab1fcb9d3))
+
 ## [1.1.10](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.9...v1.1.10) (2026-12-06)
 
 
