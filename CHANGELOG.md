@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.12](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.11...v1.1.12) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** raise minimatch override floor to 11.0.10 ([#136](https://github.com/forbiddenlink/spiralsounds/issues/136)) ([cbd46a4](https://github.com/forbiddenlink/spiralsounds/commit/cbd46a4049d347794ae883421bacfad5515bfd5a))
+
 ## [1.1.11](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.10...v1.1.11) (2026-12-07)
 
 
