@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.13](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.12...v1.1.13) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** override glob@10 to &gt;=14.0.6 &lt;15 to clear Dependabot alert ([#138](https://github.com/forbiddenlink/spiralsounds/issues/138)) ([b051a82](https://github.com/forbiddenlink/spiralsounds/commit/b051a823d99e9963ff04a75da6c206e949c15896))
+
 ## [1.1.12](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.11...v1.1.12) (2026-12-08)
 
 
