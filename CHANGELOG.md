@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.14](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.13...v1.1.14) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** patch vite and semver advisories ([#140](https://github.com/forbiddenlink/spiralsounds/issues/140)) ([c5513e0](https://github.com/forbiddenlink/spiralsounds/commit/c5513e0dd189ae4bd0dc0b225c4b6a662e76a676))
+
 ## [1.1.13](https://github.com/forbiddenlink/spiralsounds/compare/v1.1.12...v1.1.13) (2026-12-14)
 
 
